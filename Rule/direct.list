@@ -4,6 +4,7 @@ HOST,aod.itunes.apple.com,DIRECT
 HOST,audio-ssl.itunes.apple.com,DIRECT
 HOST,audio.itunes.apple.com,DIRECT
 HOST,mvod.itunes.apple.com,DIRECT
+HOST,sese.ssxz.org,DIRECT
 HOST,streamingaudio.itunes.apple.com,DIRECT
 HOST-SUFFIX,aaplimg.com,DIRECT
 HOST-SUFFIX,apple.co,DIRECT
